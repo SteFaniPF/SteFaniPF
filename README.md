@@ -17,7 +17,7 @@
 ## 👨‍💻 Sobre mim
 > **Financial Projects professional with 10+ years of experience, currently transitioning into a career as a Data Analyst, combining business knowledge, technical expertise, and analytical thinking to turn data into actionable insights.**
 
-- 🔄 **Career Transition** — moving from Financial Projects and ERP Systems to Data Analytics.
+- 🔄 **Career Transition** — moving from Financial Projects and Functional Support to Data Analytics.
 - 📊 **Data Analytics** — data analysis, validation, pattern identification, and business insights.
 - 💻 **Technical Skills** — SAP FI, Oracle EBS, SQL, PL/SQL, Python, and Power BI.
 - 🏦 **Business Expertise** — Order-to-Cash (O2C), Procure-to-Pay (P2P), Record-to-Report (R2R), and financial processes.
